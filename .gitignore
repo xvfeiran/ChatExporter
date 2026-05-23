@@ -1,0 +1,37 @@
+# 开发文件
+*.ts
+*.backup.js
+*.backup.js.*
+test*.html
+test*.js
+scroll-test.html
+diagnose*.js
+network-interceptor.js
+simple-scroll-test.js
+
+# 构建文件
+build/
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.log
+*.tmp
+
+# 开发配置
+tsconfig.json
+package.json
+
+# IDE配置
+.vscode/
+.idea/
+
+# 测试数据
+.playwright-mcp/
+
+# 旧文档
+README_OLD.md
+*_OLD.md
