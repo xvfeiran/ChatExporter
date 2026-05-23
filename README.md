@@ -1,4 +1,4 @@
-# AI Chat History Extractor
+# ChatExporter
 
 <div align="center">
 
@@ -121,8 +121,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/chat-history-extractor.git
-cd chat-history-extractor
+git clone https://github.com/yourusername/ChatExporter.git
+cd ChatExporter
 
 # 修改 extension/ 目录下的文件
 # 在 chrome://extensions/ 中重新加载扩展即可
@@ -133,7 +133,7 @@ cd chat-history-extractor
 
 ### 项目结构
 ```
-chat-history-extractor/
+ChatExporter/
 ├── extension/           # Chrome扩展源码
 │   ├── manifest.json   # 扩展配置
 │   ├── popup.html/js  # 弹出窗口
@@ -184,8 +184,8 @@ chat-history-extractor/
 
 ## 📮 联系方式
 
-- **问题反馈**: [GitHub Issues](https://github.com/yourusername/chat-history-extractor/issues)
-- **功能建议**: [GitHub Discussions](https://github.com/yourusername/chat-history-extractor/discussions)
+- **问题反馈**: [GitHub Issues](https://github.com/yourusername/ChatExporter/issues)
+- **功能建议**: [GitHub Discussions](https://github.com/yourusername/ChatExporter/discussions)
 
 ---
 

@@ -8,7 +8,7 @@ echo "🚀 开始构建Chrome扩展..."
 # 设置变量
 EXTENSION_DIR="extension"
 BUILD_DIR="build"
-PACKAGE_NAME="ai-chat-history-extractor-v2.0.0.zip"
+PACKAGE_NAME="chatexporter-v2.0.0.zip"
 
 # 创建构建目录
 echo "📦 创建构建目录..."

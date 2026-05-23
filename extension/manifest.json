@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "AI Chat History Extractor",
+  "name": "ChatExporter",
   "version": "2.0.0",
   "description": "Export chat history from DeepSeek, Claude, ChatGPT and other AI services to JSON files for backup and analysis.",
   "permissions": [
@@ -27,7 +27,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "AI Chat History Extractor"
+    "default_title": "ChatExporter"
   },
   "icons": {
     "16": "icons/icon.svg",
